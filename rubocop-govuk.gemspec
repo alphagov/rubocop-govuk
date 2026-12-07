@@ -16,7 +16,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rake", "~> 13"
 
   spec.add_dependency "rubocop", "1.92.3"
-  spec.add_dependency "rubocop-ast", "1.53.0"
+  spec.add_dependency "rubocop-ast", "1.54.0"
   spec.add_dependency "rubocop-capybara", "3.1.0"
   spec.add_dependency "rubocop-rails", "2.38.0"
   spec.add_dependency "rubocop-rake", "0.7.1"
